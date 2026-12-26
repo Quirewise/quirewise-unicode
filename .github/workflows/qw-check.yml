@@ -1,0 +1,14 @@
+name: Quirewise check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: Quirewise/quirewise-check/.github/workflows/audit.yml@b7538888899f28c7f2a4b61307535d14572324df
+    with:
+      phase: merge
+      config_path: .github/qw-check.json

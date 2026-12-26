@@ -1,0 +1,8 @@
+* text=auto eol=lf
+tests/data/LineBreakTest-18.txt whitespace=-trailing-space
+tests/data/NormalizationTest-18.txt whitespace=-trailing-space
+tests/data/GraphemeBreakTest.txt whitespace=-trailing-space
+tests/data/WordBreakTest.txt whitespace=-trailing-space
+tests/data/SentenceBreakTest.txt whitespace=-trailing-space
+tests/data/CaseFolding.txt whitespace=-trailing-space
+tests/data/DerivedNormalizationProps-18.txt whitespace=-trailing-space
