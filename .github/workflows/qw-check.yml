@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   check:
-    uses: Quirewise/quirewise-check/.github/workflows/audit.yml@b7538888899f28c7f2a4b61307535d14572324df
+    uses: Quirewise/quirewise-check/.github/workflows/audit.yml@fd4bd681fc5c05be25d3ba2b55b8b59aadf6693e
     with:
       phase: merge
       config_path: .github/qw-check.json
